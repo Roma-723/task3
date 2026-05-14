@@ -19,12 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "My project",
     description: "my project 2",
-
-    images: [
-      {
-        url: "https://www.vectorstock.com/royalty-free-vector/male-person-icon-man-design-graphic-vector-9473285",
-      },
-    ],
+  images: "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2024-08/240822-Cristiano-Ronaldo-ch-1324-5a0450.jpg"
   },
 };
 
